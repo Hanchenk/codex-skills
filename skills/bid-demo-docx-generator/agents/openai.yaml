@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bid Demo DOCX Generator"
+  short_description: "从投标要求生成演示系统截图和Word标书"
+  default_prompt: "Use $bid-demo-docx-generator to turn a bid requirements document into a screenshot-backed Word proposal."
